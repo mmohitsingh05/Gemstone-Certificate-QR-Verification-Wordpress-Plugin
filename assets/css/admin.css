@@ -1,0 +1,107 @@
+/* Gemstone Certificate Admin Styles */
+
+.gc-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.gc-stat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.gc-stat-box h3 {
+    margin: 0 0 10px 0;
+    color: #666;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.gc-stat-box p {
+    font-size: 36px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.gc-recent-certificates {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+.gc-field-row {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.gc-field-row input[type="text"] {
+    flex: 1;
+    min-width: 200px;
+}
+
+.gc-field-row select {
+    width: 150px;
+}
+
+.gc-remove-field {
+    background: #dc3232;
+    color: white;
+    border-color: #dc3232;
+}
+
+.gc-remove-field:hover {
+    background: #a00;
+    border-color: #a00;
+}
+
+#gc-add-field {
+    margin-top: 10px;
+}
+
+/* Certificate Type List */
+.gc-certificate-types-list {
+    margin-top: 20px;
+}
+
+/* Quick Links */
+.gc-quick-links {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.gc-quick-links .button {
+    margin-right: 10px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .gc-dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .gc-field-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .gc-field-row input[type="text"],
+    .gc-field-row select {
+        width: 100%;
+    }
+}
